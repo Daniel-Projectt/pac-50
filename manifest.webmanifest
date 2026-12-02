@@ -1,0 +1,13 @@
+{
+  "name": "PAC — The 50 Cards",
+  "short_name": "PAC 50",
+  "description": "All 50 review cards with flashcards and practice.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f1e8",
+  "theme_color": "#f5f1e8",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
